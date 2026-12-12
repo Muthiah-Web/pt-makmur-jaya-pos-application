@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Next.js build output & caches
+.next/
+out/
+
+# Environment files (jangan pernah commit kredensial)
+.env
+.env.local
+.env*.local
+!.env.example
+
+# TypeScript build info
+*.tsbuildinfo
+next-env.d.ts
+
+# Drizzle generated migrations are versioned intentionally (uncomment if migrations are not used):
+# drizzle/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor / tooling local
+.vscode/
+.idea/
+.kilo/

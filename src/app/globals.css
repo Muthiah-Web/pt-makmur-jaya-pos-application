@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #1e3a8a;
+  --color-primary-hover: #172554;
+  --color-secondary: #15803d;
+  --color-secondary-hover: #14532d;
+  --color-tertiary: #d97706;
+}
+
+html,
+body {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* Seluruh angka (nominal Rupiah, stok, nomor nota, statistik) memakai angka tabular. */
+body {
+  font-variant-numeric: tabular-nums;
+}
+
+button:not(:disabled),
+[role="button"] {
+  cursor: pointer;
+}
+
+/* Cetak: hanya tampilkan area .print-area (struk / laporan). */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute !important;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #fff !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
